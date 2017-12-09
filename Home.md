@@ -1,1 +1,1 @@
-Welcome to the flex-project wiki!
+[Database Schema](../Database-Schema)
