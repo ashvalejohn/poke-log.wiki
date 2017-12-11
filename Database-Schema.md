@@ -19,8 +19,7 @@
 | date            | date          | not null                 |
 | dose            | integer       | not null                 |<-- in mLs
 | bleed_id        | []integer	  | indexed                  |<-- may have multiple bleeds per infusion
-| created_at      | datetime	  | not null                 |
-| updated_at      | datetime	  | not null                 |
+
 
 ## Bleed
 | Column Name     | Data Type     | Details                  |
