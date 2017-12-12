@@ -28,5 +28,6 @@
 * `/login`
 * `/signup`
 * `/pokes/new`
-* `/pokes/calendar`
-* `/bleeds`
+* `/pokes` <-- calendar
+* `/bleeds` <-- heatmap
+* `/settings`
