@@ -3,7 +3,7 @@
   entities: {
     user: {
       id: 1,
-      username: ashley
+      email: ashley@ashley.com
     },
     infusions: {
       1: {
