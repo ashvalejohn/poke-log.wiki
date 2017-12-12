@@ -7,20 +7,26 @@
 * `PATCH /api/users/:id`
 * `DELETE /api/users/:id`
 
-### session
+### Session
 * `POST /api/session` -- login
 * `DELETE /api/session` -- logout
 
-### infusions
-* `GET /api/infusions`
-* `POST /api/infusions`
-* `PATCH /api/infusions/:id`
-* `DELETE /api/infusions/:id`
+### Pokes
+* `GET /api/pokes`
+* `POST /api/pokes`
+* `PATCH /api/pokes/:id`
+* `DELETE /api/pokes/:id`
 
-### bleeds
+### Bleeds
 * `POST /api/bleeds`
 * `PATCH /api/bleeds/:id`
 * `DELETE /api/bleeds/:id`
 
-## Frontend Routes
 ---------------
+
+## Frontend Routes
+* `/login`
+* `/signup`
+* `/pokes/new`
+* `/pokes/calendar`
+* `/bleeds`
